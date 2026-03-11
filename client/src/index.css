@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-family-sans: 'Manrope', ui-sans-serif, system-ui;
+  --font-family-display: 'Space Grotesk', ui-sans-serif, system-ui;
+
+  --color-ink-900: #101323;
+  --color-ink-800: #171b2e;
+  --color-ink-700: #1f243b;
+
+  --color-cloud-50: #f6f8fb;
+  --color-cloud-100: #eef2f7;
+  --color-cloud-200: #dde5f1;
+  --color-cloud-300: #c4d1e5;
+
+  --color-accent-50: #eef8f3;
+  --color-accent-100: #d8f0e4;
+  --color-accent-500: #2f9c6a;
+
+  --color-gold-100: #fef3c7;
+  --color-gold-500: #d97706;
+
+  --color-rose-100: #fee2e2;
+  --color-rose-500: #ef4444;
+
+  --shadow-soft: 0 12px 30px rgba(16, 19, 35, 0.08);
+  --shadow-card: 0 10px 24px rgba(16, 19, 35, 0.06);
+}
+
+@layer base {
+  button {
+    @apply transition-colors duration-150 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-1;
+  }
+
+  button:disabled {
+    @apply opacity-60 cursor-not-allowed;
+  }
+
+  a {
+    @apply transition-colors duration-150 ease-out;
+  }
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-family-sans);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-family-display);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #c4d1e5;
+  border-radius: 999px;
+}
